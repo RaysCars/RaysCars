@@ -19,7 +19,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh repo list RaysCars --limit 100 --json name,description,url,visibility \
-            --jq '[.[] | select(.visibility == "PUBLIC") | select(.name != "RaysCars")] | sort_by(.name | ascii_downcase) | .[] | "- [" + .name + "](" + .url + ")" + (if .description and .description != "" then ", " + (.description[0:1] | ascii_downcase) + .description[1:] else "" end)' > /tmp/repos.md
+            --jq '[.[] | select(.visibility == "PUBLIC") | select(.name != "RaysCars")] | sort_by(.name | ascii_downcase) | .[] | "- [" + .name + "](" + .url + ")" + (if .description and .description != "" then ", " + .description else "" end)' > /tmp/repos.md
           python3 - <<'PYEOF'
           readme = open('README.md').read()
           items = open('/tmp/repos.md').read().strip()
