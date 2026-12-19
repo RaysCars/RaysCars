@@ -27,11 +27,9 @@ ali alexander tracy beanz noah benjamin andy biggs lauren boebert mo brooks alex
 
 - [filebrowser-quantum-rayscars](https://github.com/RaysCars/filebrowser-quantum-rayscars), public patches for FileBrowser Quantum, patch files only, no fork
 - [Blocklist](https://github.com/RaysCars/Blocklist)
-- [scripts](https://github.com/RaysCars/scripts)
 - [vmug2023](https://github.com/RaysCars/vmug2023)
 - [FlatEarth](https://github.com/RaysCars/FlatEarth), Falsifications of the Globe Earth
 - [portainer](https://github.com/RaysCars/portainer)
 - [myScripts](https://github.com/RaysCars/myScripts), a collection of my scripts and code
-- [pihole](https://github.com/RaysCars/pihole), pihole config
 - [NetworkUtils](https://github.com/RaysCars/NetworkUtils), Powershell Ping and Port scanners
 - [AdobeAcrobatAnnonyanceKiller](https://github.com/RaysCars/AdobeAcrobatAnnonyanceKiller), Adobe Acrobat Annonyance Killer
