@@ -25,6 +25,7 @@ ali alexander tracy beanz noah benjamin andy biggs lauren boebert mo brooks alex
 
 ## Repos
 
+<!-- REPOS:START -->
 - [filebrowser-quantum-rayscars](https://github.com/RaysCars/filebrowser-quantum-rayscars), public patches for FileBrowser Quantum, patch files only, no fork
 - [Blocklist](https://github.com/RaysCars/Blocklist)
 - [vmug2023](https://github.com/RaysCars/vmug2023)
@@ -33,3 +34,4 @@ ali alexander tracy beanz noah benjamin andy biggs lauren boebert mo brooks alex
 - [myScripts](https://github.com/RaysCars/myScripts), a collection of my scripts and code
 - [NetworkUtils](https://github.com/RaysCars/NetworkUtils), Powershell Ping and Port scanners
 - [AdobeAcrobatAnnonyanceKiller](https://github.com/RaysCars/AdobeAcrobatAnnonyanceKiller), Adobe Acrobat Annonyance Killer
+<!-- REPOS:END -->
